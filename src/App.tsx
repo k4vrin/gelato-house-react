@@ -2,7 +2,7 @@ function App() {
 
   return (
     <>
-      Hello world
+      <div className="bg-red-900">Hello world</div>
     </>
   )
 }
